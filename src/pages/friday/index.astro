@@ -1,0 +1,18 @@
+---
+import Base from '../../layouts/Base.astro';
+import { url } from '../../lib/url';
+---
+<Base title="Friday" description="Friday is a desktop app that reads your Google Calendar to help you plan your day.">
+  <section class="container page stack">
+    <span class="eyebrow">Friday</span>
+    <h1>Friday</h1>
+    <p class="lede">Friday is a desktop app that reads your Google Calendar to help you plan your day.</p>
+    <h2>Google data</h2>
+    <p>When you sign in with Google, Friday asks for your email address, your basic profile and read-only access to your calendars. It cannot create, change or delete events.</p>
+    <p>Friday runs on your computer. Your calendar data is read on your device and is not sent to WaffleParty servers or sold or shared with anyone.</p>
+    <p>Details are in the <a href={url('/friday/privacy')}>privacy policy</a> and the <a href={url('/friday/terms')}>terms of service</a>.</p>
+    <h2>Contact</h2>
+    <p><a href="mailto:hello@waffleparty.ai">hello@waffleparty.ai</a></p>
+  </section>
+</Base>
+<style>.page { padding-block: 4rem; max-width: 52rem; } .page h2 { margin-top: 1.5rem; }</style>
