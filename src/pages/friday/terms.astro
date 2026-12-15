@@ -1,0 +1,34 @@
+---
+import Base from '../../layouts/Base.astro';
+import { url } from '../../lib/url';
+---
+<Base title="Friday terms of service" description="Terms for using the Friday desktop app.">
+  <section class="container page stack">
+    <span class="eyebrow">Friday</span>
+    <h1>Terms of service</h1>
+    <p><strong>Effective date:</strong> December 15, 2026</p>
+    <p>These terms apply to your use of Friday, a desktop app published by WaffleParty. By using Friday you agree to them.</p>
+
+    <h2>Use</h2>
+    <p>You may use Friday for personal or work purposes with Google accounts you are authorized to use. You are responsible for your use of Friday and for complying with Google's terms for your account.</p>
+
+    <h2>Your data</h2>
+    <p>Friday reads your Google account and calendar data as described in the <a href={url('/friday/privacy')}>privacy policy</a>. You keep all rights to your data.</p>
+
+    <h2>No warranty</h2>
+    <p>Friday is provided "as is", without warranties of any kind. We do not guarantee that it will be available, error-free or accurate.</p>
+
+    <h2>Limitation of liability</h2>
+    <p>To the extent permitted by law, WaffleParty is not liable for any indirect, incidental or consequential damages arising from your use of Friday.</p>
+
+    <h2>Termination</h2>
+    <p>You can stop using Friday and revoke its access at any time. We may discontinue Friday at any time.</p>
+
+    <h2>Changes</h2>
+    <p>We may update these terms. Changes take effect when posted on this page with a new effective date.</p>
+
+    <h2>Contact</h2>
+    <p><a href="mailto:hello@waffleparty.ai">hello@waffleparty.ai</a></p>
+  </section>
+</Base>
+<style>.page { padding-block: 4rem; max-width: 52rem; } .page h2 { margin-top: 1.5rem; }</style>
